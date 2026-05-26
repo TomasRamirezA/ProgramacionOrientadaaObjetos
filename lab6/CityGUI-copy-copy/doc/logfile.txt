@@ -1,0 +1,173 @@
+Project documentation
+<---- javadoc command: ---->
+C:\Program Files\BlueJ\jdk\bin\javadoc.exe
+-sourcepath
+C:\Users\Tomas Ramires\Downloads\lab3\CityGUI
+-source
+17
+-classpath
+C:\Program Files\BlueJ\lib\bluejcore.jar;C:\Program Files\BlueJ\lib\javafx-base-20.0.1-win.jar;C:\Program Files\BlueJ\lib\javafx-base-20.0.1.jar;C:\Program Files\BlueJ\lib\javafx-controls-20.0.1-win.jar;C:\Program Files\BlueJ\lib\javafx-controls-20.0.1.jar;C:\Program Files\BlueJ\lib\javafx-fxml-20.0.1-win.jar;C:\Program Files\BlueJ\lib\javafx-graphics-20.0.1-win.jar;C:\Program Files\BlueJ\lib\javafx-graphics-20.0.1.jar;C:\Program Files\BlueJ\lib\javafx-media-20.0.1-win.jar;C:\Program Files\BlueJ\lib\javafx-media-20.0.1.jar;C:\Program Files\BlueJ\lib\javafx-swing-20.0.1-win.jar;C:\Program Files\BlueJ\lib\javafx-web-20.0.1-win.jar;C:\Program Files\BlueJ\lib\junit-4.12.jar;C:\Program Files\BlueJ\lib\junit-jupiter-5.5.2.jar;C:\Program Files\BlueJ\lib\junit-jupiter-api-5.5.2.jar;C:\Program Files\BlueJ\lib\junit-jupiter-engine-5.5.2.jar;C:\Program Files\BlueJ\lib\junit-jupiter-params-5.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-commons-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-engine-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-launcher-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-platform-suite-api-1.5.2.jar;C:\Program Files\BlueJ\lib\junit-vintage-engine-5.5.2.jar;C:\Program Files\BlueJ\lib\hamcrest-core-1.3.jar;C:\Program Files\BlueJ\lib\opentest4j-1.2.0.jar;C:\Program Files\BlueJ\lib\lang-stride.jar;C:\Users\Tomas Ramires\Downloads\lab3\CityGUI
+-d
+C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc
+-encoding
+UTF-8
+-charset
+UTF-8
+-doctitle
+CityGUI
+-windowtitle
+CityGUI
+-author
+-version
+-nodeprecated
+-package
+-Xdoclint:none
+-link
+https://docs.oracle.com/en/java/javase/17/docs/api/
+presentation
+Test
+domain
+<---- end of javadoc command ---->
+Loading source files for package presentation...
+Loading source files for package Test...
+Loading source files for package domain...
+Constructing Javadoc information...
+warning: unknown enum constant Status.STABLE
+  reason: class file for org.apiguardian.api.API$Status not found
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+warning: unknown enum constant Status.STABLE
+Building index for all the packages and classes...
+Standard Doclet version 17.0.4.1+1
+Building tree for all the packages and classes...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\domain\Agent.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\domain\Assassin.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\Test\AssassinTest.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\domain\Building.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\Test\BuildingTest.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\domain\City.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\presentation\CityGUI.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\Test\CityTest.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\domain\Item.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\domain\Person.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\Test\PersonTest.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\presentation\PhotoCity.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\domain\Schelling.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\Test\SchellingTest.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\domain\TrafficLight.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\Test\TrafficLightTest.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\domain\Walker.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\Test\WalkerTest.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\domain\package-summary.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\domain\package-tree.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\presentation\package-summary.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\presentation\package-tree.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\Test\package-summary.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\Test\package-tree.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\constant-values.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\serialized-form.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\overview-tree.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\index.html...
+Building index for all classes...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\allclasses-index.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\allpackages-index.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\index-all.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\overview-summary.html...
+Generating C:\Users\Tomas Ramires\Downloads\lab3\CityGUI\doc\help-doc.html...
+100 warnings

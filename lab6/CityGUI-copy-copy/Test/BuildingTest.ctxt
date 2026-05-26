@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=BuildingTest
+comment1.params=
+comment1.target=void\ setUp()
+comment2.params=
+comment2.target=void\ testBuildingConstructor_Success()
+comment3.params=
+comment3.target=void\ testGetColor()
+comment4.params=
+comment4.target=void\ testShape()
+comment5.params=
+comment5.target=void\ testIsActive()
+comment6.params=
+comment6.target=void\ testIsAgent()
+comment7.params=
+comment7.target=void\ testIsInsideBuilding()
+numComments=8

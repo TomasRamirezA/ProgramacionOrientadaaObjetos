@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Schelling
+comment0.text=\r\n\ La\ clase\ Schelling\ representa\ a\ una\ persona\ que\ sigue\ las\ reglas\ de\ Schelling.\r\n\ @version\ 1.0\r\n
+comment1.params=city\ row\ column
+comment1.target=Schelling(City,\ int,\ int)
+comment1.text=\r\n\ Constructor\ de\ la\ clase\ Schelling\ que\ crea\ una\ persona\ de\ Schelling.\r\n\ @param\ city\ La\ ciudad.\r\n\ @param\ row\ Fila\ inicial.\r\n\ @param\ column\ Columna\ inicial.\r\n
+comment2.params=
+comment2.target=void\ decide()
+comment2.text=\r\n\ Eval\u00FAa\ la\ vecindad\ y\ decide\ el\ estado\ de\ \u00E1nimo\ y\ si\ debe\ moverse.\r\n\ -\ Indiferente\ si\ todos\ los\ vecinos\ son\ como\ ellos\ o\ no\ tienen\ vecinos.\r\n\ -\ Insatisfecho\ si\ menos\ de\ 1/3\ de\ los\ vecinos\ son\ como\ ellos.\r\n\ -\ Satisfecho\ si\ m\u00E1s\ de\ 1/3\ de\ los\ vecinos\ son\ como\ ellos\ y\ no\ todos\ son\ como\ ellos.\r\n
+comment3.params=
+comment3.target=int\ countNeighbors()
+comment3.text=\r\n\ Cuenta\ el\ n\u00FAmero\ total\ de\ vecinos\ (de\ cualquier\ tipo).\r\n\ @return\ El\ n\u00FAmero\ total\ de\ vecinos.\r\n
+comment4.params=
+comment4.target=void\ moveIfNeeded()
+comment4.text=\r\n\ Mueve\ la\ persona\ solo\ si\ est\u00E1\ insatisfecha\ y\ solo\ un\ paso\ en\ la\ cuadr\u00EDcula.\r\n\ Se\ mueve\ a\ una\ celda\ adyacente\ vac\u00EDa\ aleatoria.\r\n
+comment5.params=array
+comment5.target=void\ shuffleArray(int[][])
+comment5.text=\r\n\ Mezcla\ un\ arreglo\ usando\ el\ algoritmo\ Fisher-Yates\r\n\ @param\ array\ El\ arreglo\ a\ mezclar\r\n
+numComments=6

@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=ciclo1Test
+comment1.params=
+comment1.target=void\ testCrearFosoPequeno()
+comment2.params=
+comment2.target=void\ testCrearFosoGrande()
+comment3.params=
+comment3.target=void\ testPutSeedsA\u00F1adirSemillas()
+comment4.params=
+comment4.target=void\ testRemoveSeedsEliminarSemillas()
+comment5.params=
+comment5.target=void\ testSeedsContarSemillas()
+numComments=6

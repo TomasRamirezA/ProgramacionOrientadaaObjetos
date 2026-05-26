@@ -1,0 +1,15 @@
+#BlueJ class context
+comment0.target=TrafficLightTest
+comment1.params=
+comment1.target=void\ setUp()
+comment2.params=
+comment2.target=void\ testInitialState()
+comment3.params=
+comment3.target=void\ testChangeState()
+comment4.params=
+comment4.target=void\ testShape()
+comment5.params=
+comment5.target=void\ testIsActive()
+comment6.params=
+comment6.target=void\ testIsAgent()
+numComments=7

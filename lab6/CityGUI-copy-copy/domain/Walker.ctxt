@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Walker
+comment0.text=\r\n\ La\ clase\ Walker\ representa\ a\ un\ caminante\ en\ la\ ciudad.\r\n\ @version\ 2.1\r\n\ @actores\ Tomas\ Ramirez\ y\ Juan\ Pablo.\r\n
+comment1.params=city\ row\ column
+comment1.target=Walker(City,\ int,\ int)
+comment1.text=\r\n\ Constructor\ del\ caminante.\r\n\ @param\ city\ La\ ciudad.\r\n\ @param\ row\ Fila\ inicial.\r\n\ @param\ column\ Columna\ inicial.\r\n
+comment2.params=
+comment2.target=void\ decide()
+comment2.text=\r\n\ M\u00E9todo\ de\ decisi\u00F3n\ del\ caminante.\r\n
+comment3.params=
+comment3.target=boolean\ hasNeighborItem()
+comment3.text=\r\n\ Verifica\ si\ hay\ al\ menos\ un\ item\ diagonal\r\n\ @return\ "true"\ si\ hay\ un\ \u00EDtem\ diagonal,"false"\ si\ no.\r\n
+comment4.params=
+comment4.target=boolean\ moveNorth()
+comment4.text=\r\n\ Intenta\ moverse\ al\ norte.\ \r\n\ @return\ "true"\ si\ se\ mueve\ y\ false\ si\ no.\r\n
+comment5.params=
+comment5.target=int\ shape()
+comment5.text=\r\n\ Devuelve\ la\ forma\ del\ caminante.\r\n\ @return\ La\ forma\ es\ cuadrada.\r\n
+numComments=6

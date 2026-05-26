@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=PitTest
+comment0.text=\r\n\ Pruebas\ unitarias\ para\ la\ clase\ Pit.\r\n
+comment1.params=
+comment1.target=void\ setUp()
+comment2.params=
+comment2.target=void\ testChangeColors()
+comment3.params=
+comment3.target=void\ testMoveTo()
+numComments=4

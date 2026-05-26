@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Seed
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Seed\ here.\r\n\ \r\n\ @author\ (your\ name)\ \r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=Seed()
+comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ Seed\r\n
+comment2.params=newSize
+comment2.target=void\ changeSeedSize(int)
+comment2.text=\r\n\ Cambia\ el\ tama\u00F1o\ de\ la\ semilla.\r\n\ @param\ newSize\ el\ nuevo\ tama\u00F1o\ de\ la\ semilla\ en\ p\u00EDxeles.\r\n
+comment3.params=newX\ newY
+comment3.target=void\ moveTo(int,\ int)
+comment3.text=\r\n\ Mueve\ la\ semilla\ a\ una\ nueva\ posici\u00F3n.\r\n\ @param\ newX\ la\ nueva\ posici\u00F3n\ en\ x.\r\n\ @param\ newY\ la\ nueva\ posici\u00F3n\ en\ y.\r\n
+comment4.params=newColor
+comment4.target=void\ changeSeedColor(java.lang.String)
+comment4.text=\r\n\ Cambia\ el\ color\ de\ la\ semilla.\r\n\ @param\ newColor\ el\ nuevo\ color\ de\ la\ semilla.\r\n
+comment5.params=
+comment5.target=void\ makeVisible()
+comment5.text=\r\n\ Hace\ visible\ la\ semilla.\r\n
+comment6.params=
+comment6.target=void\ makeInvisible()
+comment6.text=\r\n\ Hace\ invisible\ la\ semilla.\r\n
+comment7.params=
+comment7.target=boolean\ isVisible()
+comment7.text=\r\n\ Verifica\ si\ la\ semilla\ est\u00E1\ visible\r\n\ @return\ true\ si\ la\ semilla\ est\u00E1\ visible,\ false\ si\ no\r\n
+numComments=8

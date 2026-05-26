@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Person
+comment0.text=\r\n\ La\ clase\ Person\ representa\ a\ una\ persona\ en\ la\ ciudad.\r\n\ @version\ 2.5\r\n\ @actores\ Tomas\ Ramirez\ y\ Juan\ Pablo.\r\n
+comment1.params=city\ row\ column
+comment1.target=Person(City,\ int,\ int)
+comment1.text=Constructor\ de\ la\ clase\ persona\ que\ crea\ una\ persona\ instanciandola.\r\n\ @param\ city\ La\ ciudad.\r\n\ @param\ row\ Fila\ inicial.\r\n\ @param\ column\ Columna\ inicial.\r\n
+comment2.params=
+comment2.target=int\ getRow()
+comment2.text=\r\n\ Retorna\ la\ fila.\r\n\ @return\ la\ fila.\r\n
+comment3.params=
+comment3.target=int\ getColumn()
+comment3.text=\r\n\ Retorna\ la\ columna.\r\n\ @return\ la\ columna.\r\n
+comment4.params=
+comment4.target=java.awt.Color\ getColor()
+comment4.text=\r\n\ Retorna\ el\ color\ de\ la\ persona.\r\n\ @return\ color\ actual.\r\n
+comment5.params=
+comment5.target=void\ decide()
+comment5.text=\r\n\ Decisiones\ para\ el\ estado\ de\ animo\ de\ la\ persona.\r\n
+comment6.params=
+comment6.target=void\ change()
+comment6.text=\r\n\ Cambiar\ su\ estado\ actual.\r\n
+comment7.params=
+comment7.target=boolean\ isActive()
+comment7.text=\r\n\ Indica\ si\ la\ persona\ est\u00E1\ activa.\r\n\ @return\ Siempre\ devuelve\ "true".\r\n
+numComments=8

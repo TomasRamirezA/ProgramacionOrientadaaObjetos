@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=TrafficLight
+comment0.text=\r\n\ La\ clase\ TrafficLight\ simula\ el\ funcionamiento\ de\ un\ sem\u00E1foro\ dentro\ de\ una\ aplicacion.\r\n\ @version\ 1.8\r\n\ @actores\ Tomas\ Ramirez\ y\ Juan\ Pablo.\r\n
+comment1.params=
+comment1.target=TrafficLight()
+comment1.text=\r\n\ Constructor\ de\ la\ clase\ TrafficLight\r\n
+comment2.params=
+comment2.target=void\ decide()
+comment2.text=\r\n\ M\u00E9todo\ para\ tomar\ decisiones.\r\n
+comment3.params=
+comment3.target=void\ change()
+comment3.text=\r\n\ Cambia\ el\ estado\ del\ sem\u00E1foro\ al\ siguiente\ en\ la\ secuencia\:\r\n\ ROJO,AMARILLO,VERDE.\r\n
+comment4.params=
+comment4.target=java.awt.Color\ getColor()
+comment4.text=\r\n\ Devuelve\ el\ color\ del\ sem\u00E1foro.\r\n\ @return\ El\ color\ del\ sem\u00E1foro.\r\n
+comment5.params=
+comment5.target=int\ shape()
+comment5.text=\r\n\ Devuelve\ la\ forma\ del\ sem\u00E1foro.\r\n\ @return\ La\ forma\ del\ sem\u00E1foro.\r\n
+comment6.params=
+comment6.target=boolean\ isActive()
+comment6.text=\r\n\ Indica\ si\ el\ sem\u00E1foro\ est\u00E1\ activo.\r\n\ @return\ true\ ya\ que\ siempre\ esta\ activo\r\n
+comment7.params=
+comment7.target=boolean\ isAgent()
+comment7.text=\r\n\ Indica\ si\ el\ sem\u00E1foro\ es\ un\ agente.\r\n\ @return\ false\ ya\ que\ no\ es\ un\ agente.\r\n
+numComments=8
